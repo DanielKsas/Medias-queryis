@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarjetas de Producto</title>
+
+  <H1>La mejor pagina in the world</H1>
+<style>
+    /* Acá voy a crear los estilos (los estilos estaban en otro archivo pero no sé porque no me muestra los estilos, unicamente se ve el html)*/
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f4f4f4;
+    }
+    h1{
+        text-align: center;
+        color: rgb(17, 17, 17);
+        
+    }
+
+    .contenedor {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .tarjeta {
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
+        text-align: center;
+        transition: transform 0.3s, background-color 0.3s;
+    }
+
+    .tarjeta:hover {
+        transform: scale(1.05);
+    }
+
+    .tarjeta img {
+           width: 100%;        
+    height: 150px;       
+    object-fit: cover;   
+    transition: transform 0.3s ease; 
+    }
+
+    .tarjeta:hover img {
+        transform: scale(1.05);
+    }
+
+    .info {
+        padding: 15px;
+    }
+
+    .info h3 {
+        margin: 10px 0;
+    }
+
+    .info p {
+        font-size: 14px;
+        color: #020202;
+    }
+
+    .precio {
+        font-size: 18px;
+        font-weight: bold;
+        margin: 10px 0;
+    }
+
+    .boton {
+        display: inline-block;
+        padding: 10px 15px;
+        background-color: #333;
+        color: white;
+        border: none;
+        cursor: pointer;
+        border-radius: 5px;
+        transition: background-color 0.3s, transform 0.3s;
+    }
+
+    .boton:hover {
+        background-color: #555;
+        transform: scale(1.05);
+    }
+
+    /* Acá vamos a empezar a crea y a jugar con las Media qurrys */
+    @media (min-width: 1024px) {
+        .tarjeta {
+            background-color: blue;
+            color: white;
+        }
+        .contenedor{
+            grid-template-columns: repeat(3,1fr);
+        }
+    }
+
+    @media (min-width: 768px) and (max-width: 1023px) {
+        .tarjeta {
+            background-color: green;
+            color: white;
+        }
+    }
+
+    @media (max-width: 767px) {
+        .tarjeta {
+            background-color: yellow;
+            color: black;
+        }
+    }
+
+</style>
+</head>
+<body>
+    
+<div class="contenedor">
+
+
+    <div class="tarjeta">
+        <img src="https://assets.goal.com/images/v3/blt2aaca933046f8b00/Cristiano%20Ronaldo%20Portugal%202024%20(4).jpg" alt="Producto 1">
+          <div class="info">
+            <h3>El mejor 😍</h3>
+            <p>Jugador portugués, unico, el jugador mas completo de la historia,
+                maximo goleador en UFCL, SELECCIONES, CLUBES, REAL MADRID, EURO,
+                ELIMINATORIAS, CABEZA, y maximo asistidor de la champions y la 
+                seleccion portuguesa:
+                Recomendación: No nada, es el jugador perfecto, hará todo solo.
+            </p>
+            <div class="precio">$200.000.000.000</div>
+            <button class="boton">Añadir al carrito</button>
+          </div>
+    </div>
+
+
+    <div class="tarjeta">
+        <img src="https://livesport-ott-images.ssl.cdn.cra.cz/r900xfq60/5f4a4143-0a95-4ddb-928c-ae5988184b0b.jpeg" alt="Producto 2">
+        <div class="info">
+            <h3>El goat the goats 🐐</h3>
+            <p>Jugador brasileño de zurda magica y regates unicos
+                capaz de destrozar a todos los jugadores de enfrente,
+                tener cuidado con abusar de su poder a la hora de usar.
+                Recomendación: No hacer enojar al goat, tiene mucha aura.
+            </p>
+            <div class="precio">$250.000.000.000.000</div>
+            <button class="boton">Añadir al carrito</button>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfNWxuaLl76j3jON4aJa4Ph_gv31CbIa42IQ&s" alt="Producto 3">
+        <div class="info">
+             <h3>Infantino y messi(siempre hay que creer en el amor👨‍❤️‍💋‍👨)</h3>
+            <p>Jugador argentino con gran magia, y una zurda envidiable,
+                y a su lado el amor de la vida, demostración de que el amor
+                puede conseguir muchas cosas juntos.
+                Recomendación: Tener a Infantino a su lado para que funcione mejor.
+            </p>
+            <div class="precio">$300.000.000</div>
+            <button class="boton">Añadir al carrito</button>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYpMr7pP0PfKIixk-j1lUMnsMe4GW3eVfz3w&s" alt="Producto 4">
+        <div class="info">
+            <h3>El pelusa ⛄</h3>
+            <p>Diego Armando Maradona, compralo y fichalo para tu equipo,
+            jugador punta con gran habilidad y una zurda magica, tener cuidado
+            en no mostrarle alguna sustancia blanca o extraña. 
+            Recomendación: No llevarlo a fiesta.
+            </p>
+            <div class="precio">$350.000.000</div>
+            <button class="boton">Añadir al carrito</button>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://www.aljazeera.com/wp-content/uploads/2025/04/2025-04-17T215037Z_1787005769_UP1EL4H1OOB7T_RTRMADP_3_SOCCER-EUROPA-MUN-OL-REPORT-1744992795.jpg?resize=770%2C513&quality=80" alt="Producto 5">
+        <div class="info">
+            <h3>El mejor defensor de la historia 💀</h3>
+            <p>El mejor central de la historia es ingles, y se llama Harry,
+             capaz de defender 20 jugadores al mismo tiempo, jugador con
+             mucha garra. Tener cuidado en que no se cruce con Antony goat.
+             Recomendación: Que juegue de delantero.
+            </p>
+            <div class="precio">$400.000.000$</div>
+            <button class="boton">Añadir al carrito</button>
+        </div>
+    </div>
+
+    <div class="tarjeta">
+        <img src="https://imagenes.noticiasrcn.com/ImgDeportesRCN/dayro_moreno_once_caldas_1.webp?w=480" alt="Producto 6">
+        <div class="info">
+            <h3>Dayro Goat 😛</h3>
+            <p>Jugador colombiano, maximo goleador del fpc y de todos los
+                colombianos, le pega de derecha, cabeza y hasta juega mejor 
+                borracho. Tener cuidado en que no entrene,
+                Recomendación: Que no entrene y darle aguardiente para un mejor 
+                rendimiento.
+            </p>
+            <div class="precio">$450.000.000$</div>
+            <button class="boton">Añadir al carrito</button>
+        </div>
+    </div>
+
+
+
+</div>
+
+</body>
+</html>
